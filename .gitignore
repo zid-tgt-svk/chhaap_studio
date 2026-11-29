@@ -3,3 +3,5 @@ prompt.txt
 .emv
 .env
 .vscode/
+.pub
+.pub.pub
