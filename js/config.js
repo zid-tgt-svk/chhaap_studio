@@ -11,7 +11,7 @@
    ===================================================================== */
 
 window.CHHAP = {
-  brand: "Chhap Studio",
+  brand: "Chhaap Studio",
   tagline: "Custom sublimation and vinyl prints on tees, made to order.",
   cities: "Kolkata · Bangalore",
   shipping: "Shipping across India",
