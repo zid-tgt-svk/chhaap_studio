@@ -20,7 +20,7 @@ window.CHHAP = {
   whatsapp: "917338670117",          // digits only, with 91 in front. Used for WhatsApp links.
   whatsappDisplay: "+91 73386 70117", // how the number is shown on the site
   phone: "+91 73386 70117",           // call number
-  instagram: "chhap_studio.in",           // Instagram handle, without the @
+  instagram: "chhaap_studio.in",           // Instagram handle, without the @
   hours: "Mon to Sat, 10:00 AM to 7:00 PM",
 
   /* ---- Home page slider: your latest designs (5 or fewer) ----
